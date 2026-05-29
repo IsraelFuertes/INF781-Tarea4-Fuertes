@@ -163,9 +163,21 @@ Finalmente, todas las validaciones críticas fueron implementadas del lado servi
 
 ---
 
-## Detección de bot
+## Detección mediante Honeypot
 
-![Bot Detectado](capturas/bot-detected.png)
+![Honeypot](capturas/honeypot-detected.png)
+
+---
+
+## Detección mediante campo invisible
+
+![Campo Invisible](capturas/hidden-field-detected.png)
+
+---
+
+## Detección mediante Time-trap
+
+![Time Trap](capturas/time-trap-detected.png)
 
 ---
 
